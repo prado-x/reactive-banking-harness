@@ -1,0 +1,68 @@
+{
+  "id": "7a90d009-2472-4e53-9cac-d0cd9eb59e0b",
+  "version": "0.1.0",
+  "createdAt": "2026-11-16T08:50:37.078Z",
+  "planId": "0dcb6bd4-6e93-457c-bd62-6cdbc3fa0b72",
+  "planHash": "e731e12a9db04da58a1ae58fd17eba51286ca8f9808c31866810f29628b745d8",
+  "application": "atlas",
+  "scenario": "dependency",
+  "mode": "synthetic-http",
+  "request": "Reprodução técnica interna com dados fictícios; verificar o critério previsto para este cenário.",
+  "status": "blocked",
+  "approval": {
+    "approved": true,
+    "planHash": "e731e12a9db04da58a1ae58fd17eba51286ca8f9808c31866810f29628b745d8",
+    "source": "internal-reproduction-local-only",
+    "at": "2026-11-16T08:50:37.078Z"
+  },
+  "traces": [
+    {
+      "step": "customer",
+      "method": "POST",
+      "path": "/customers",
+      "startedOffsetMs": 1,
+      "durationMs": 42,
+      "statusCode": 201,
+      "request": {
+        "name": "Synthetic Person",
+        "synthetic": true
+      },
+      "response": {
+        "id": "synthetic-customer",
+        "synthetic": true
+      }
+    },
+    {
+      "step": "consent",
+      "method": "POST",
+      "path": "/consents",
+      "startedOffsetMs": 2,
+      "durationMs": 73,
+      "statusCode": 503,
+      "request": {
+        "scope": "testing",
+        "synthetic": true
+      },
+      "response": {
+        "error": "injected_dependency_failure"
+      }
+    }
+  ],
+  "assertions": [],
+  "scope": "Demonstração local com APIs simuladas e dados fictícios. Não representa cliente, adoção ou resultado bancário.",
+  "findings": [
+    {
+      "type": "dependency",
+      "message": "consent: API simulada retornou 503"
+    },
+    {
+      "type": "control",
+      "message": "Operações dependentes não foram executadas."
+    }
+  ],
+  "elapsedMs": 75,
+  "sumCallMs": 115,
+  "timingNote": "Tempo decorrido medido de ponta a ponta; soma de chamadas inclui operações paralelas. Não comparar com os tempos históricos do iTomation.",
+  "completedAt": "2026-11-16T08:50:37.154Z",
+  "integrityHash": "e20fdb976ef3c5519e0694058e8001d031be7b596c8a892cd0030b2705f01fb3"
+}

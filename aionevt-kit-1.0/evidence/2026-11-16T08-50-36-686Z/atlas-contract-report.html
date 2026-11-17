@@ -1,0 +1,126 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AIOneVT · Evidências de execução</title><style>body{font:15px/1.6 system-ui;max-width:1050px;margin:40px auto;color:#183348;padding:20px}h1{border-bottom:3px solid #45a29e;padding-bottom:20px}table{border-collapse:collapse;width:100%;margin:20px 0;font-size:12px}td,th{border:1px solid #ccd8df;text-align:left;padding:10px;overflow-wrap:anywhere}th{background:#edf4f5}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f1f5f8;padding:16px;font-size:11px}small{color:#526575}@media print{body{margin:0}details{break-before:page}}</style><h1>AIOneVT · Evidências de execução</h1><p>Demonstração local com APIs simuladas e dados fictícios. Não são resultados de clientes ou bancários.</p><p><b>Divergência detectada</b> · atlas · Divergência de integração · 162 ms</p><p>ID: 9b44d820-ef69-48cf-9b58-bfc932c39a81<br>2026-11-16T08:50:36.911Z · v0.1.0</p><p>O tempo decorrido inclui operações paralelas; a soma das durações individuais não é a duração da jornada.</p><h2>Critérios de aceite</h2><table><tr><th>Critérios de aceite</th><th>Esperado</th><th>Obtido</th><th>Resultado</th></tr><tr><td>Consentimento ativo</td><td>true</td><td>true</td><td>Aprovada</td></tr><tr><td>Pessoa vinculada corretamente</td><td>synthetic-customer</td><td>injected-wrong-person</td><td>Divergência detectada</td></tr><tr><td>Consentimento preservado</td><td>synthetic-consent</td><td>synthetic-consent</td><td>Aprovada</td></tr><tr><td>Jornada pronta</td><td>ready</td><td>ready</td><td>Aprovada</td></tr></table><h2>Chamadas HTTP registradas</h2><table><tr><th>Etapa</th><th>Operação</th><th>HTTP</th><th>Duração</th></tr><tr><td>Preparar pessoa fictícia</td><td>POST /customers</td><td>201</td><td>51 ms</td></tr><tr><td>Preparar consentimento fictício</td><td>POST /consents</td><td>201</td><td>65 ms</td></tr><tr><td>Executar jornada</td><td>POST /applications</td><td>201</td><td>48 ms</td></tr><tr><td>Consultar e validar resultado</td><td>GET /applications/2789311b-36d6-43a3-809a-0d913cb86fbb</td><td>200</td><td>46 ms</td></tr></table><h2>Constatações</h2><p>Pessoa vinculada corretamente</p><h2>Inspecionar registro original</h2><p>A evidência original é preservada no idioma registrado, sem traduzir valores nem alterar seu hash de integridade.</p><pre>{
+  &quot;id&quot;: &quot;9b44d820-ef69-48cf-9b58-bfc932c39a81&quot;,
+  &quot;version&quot;: &quot;0.1.0&quot;,
+  &quot;createdAt&quot;: &quot;2026-11-16T08:50:36.911Z&quot;,
+  &quot;planId&quot;: &quot;308447cf-e515-4044-9951-8a26f8750b59&quot;,
+  &quot;planHash&quot;: &quot;36924aeaa63a7574abad8166af5bf3cd7fc0774936b750550b047568b5de5526&quot;,
+  &quot;application&quot;: &quot;atlas&quot;,
+  &quot;scenario&quot;: &quot;contract&quot;,
+  &quot;mode&quot;: &quot;synthetic-http&quot;,
+  &quot;request&quot;: &quot;Reprodução técnica interna com dados fictícios; verificar o critério previsto para este cenário.&quot;,
+  &quot;status&quot;: &quot;failed&quot;,
+  &quot;approval&quot;: {
+    &quot;approved&quot;: true,
+    &quot;planHash&quot;: &quot;36924aeaa63a7574abad8166af5bf3cd7fc0774936b750550b047568b5de5526&quot;,
+    &quot;source&quot;: &quot;internal-reproduction-local-only&quot;,
+    &quot;at&quot;: &quot;2026-11-16T08:50:36.911Z&quot;
+  },
+  &quot;traces&quot;: [
+    {
+      &quot;step&quot;: &quot;customer&quot;,
+      &quot;method&quot;: &quot;POST&quot;,
+      &quot;path&quot;: &quot;/customers&quot;,
+      &quot;startedOffsetMs&quot;: 2,
+      &quot;durationMs&quot;: 51,
+      &quot;statusCode&quot;: 201,
+      &quot;request&quot;: {
+        &quot;name&quot;: &quot;Synthetic Person&quot;,
+        &quot;synthetic&quot;: true
+      },
+      &quot;response&quot;: {
+        &quot;id&quot;: &quot;synthetic-customer&quot;,
+        &quot;synthetic&quot;: true
+      }
+    },
+    {
+      &quot;step&quot;: &quot;consent&quot;,
+      &quot;method&quot;: &quot;POST&quot;,
+      &quot;path&quot;: &quot;/consents&quot;,
+      &quot;startedOffsetMs&quot;: 2,
+      &quot;durationMs&quot;: 65,
+      &quot;statusCode&quot;: 201,
+      &quot;request&quot;: {
+        &quot;scope&quot;: &quot;testing&quot;,
+        &quot;synthetic&quot;: true
+      },
+      &quot;response&quot;: {
+        &quot;id&quot;: &quot;synthetic-consent&quot;,
+        &quot;active&quot;: true
+      }
+    },
+    {
+      &quot;step&quot;: &quot;journey&quot;,
+      &quot;method&quot;: &quot;POST&quot;,
+      &quot;path&quot;: &quot;/applications&quot;,
+      &quot;startedOffsetMs&quot;: 68,
+      &quot;durationMs&quot;: 48,
+      &quot;statusCode&quot;: 201,
+      &quot;request&quot;: {
+        &quot;customerId&quot;: &quot;synthetic-customer&quot;,
+        &quot;consentRef&quot;: &quot;synthetic-consent&quot;,
+        &quot;synthetic&quot;: true
+      },
+      &quot;response&quot;: {
+        &quot;id&quot;: &quot;2789311b-36d6-43a3-809a-0d913cb86fbb&quot;,
+        &quot;customerId&quot;: &quot;injected-wrong-person&quot;,
+        &quot;consentRef&quot;: &quot;synthetic-consent&quot;,
+        &quot;status&quot;: &quot;ready&quot;,
+        &quot;synthetic&quot;: true
+      }
+    },
+    {
+      &quot;step&quot;: &quot;verify&quot;,
+      &quot;method&quot;: &quot;GET&quot;,
+      &quot;path&quot;: &quot;/applications/2789311b-36d6-43a3-809a-0d913cb86fbb&quot;,
+      &quot;startedOffsetMs&quot;: 116,
+      &quot;durationMs&quot;: 46,
+      &quot;statusCode&quot;: 200,
+      &quot;request&quot;: null,
+      &quot;response&quot;: {
+        &quot;id&quot;: &quot;2789311b-36d6-43a3-809a-0d913cb86fbb&quot;,
+        &quot;customerId&quot;: &quot;injected-wrong-person&quot;,
+        &quot;consentRef&quot;: &quot;synthetic-consent&quot;,
+        &quot;status&quot;: &quot;ready&quot;,
+        &quot;synthetic&quot;: true
+      }
+    }
+  ],
+  &quot;assertions&quot;: [
+    {
+      &quot;label&quot;: &quot;Consentimento ativo&quot;,
+      &quot;expected&quot;: true,
+      &quot;actual&quot;: true,
+      &quot;passed&quot;: true
+    },
+    {
+      &quot;label&quot;: &quot;Pessoa vinculada corretamente&quot;,
+      &quot;expected&quot;: &quot;synthetic-customer&quot;,
+      &quot;actual&quot;: &quot;injected-wrong-person&quot;,
+      &quot;passed&quot;: false
+    },
+    {
+      &quot;label&quot;: &quot;Consentimento preservado&quot;,
+      &quot;expected&quot;: &quot;synthetic-consent&quot;,
+      &quot;actual&quot;: &quot;synthetic-consent&quot;,
+      &quot;passed&quot;: true
+    },
+    {
+      &quot;label&quot;: &quot;Jornada pronta&quot;,
+      &quot;expected&quot;: &quot;ready&quot;,
+      &quot;actual&quot;: &quot;ready&quot;,
+      &quot;passed&quot;: true
+    }
+  ],
+  &quot;scope&quot;: &quot;Demonstração local com APIs simuladas e dados fictícios. Não representa cliente, adoção ou resultado bancário.&quot;,
+  &quot;findings&quot;: [
+    {
+      &quot;type&quot;: &quot;assertion&quot;,
+      &quot;message&quot;: &quot;Pessoa vinculada corretamente&quot;
+    }
+  ],
+  &quot;elapsedMs&quot;: 162,
+  &quot;sumCallMs&quot;: 210,
+  &quot;timingNote&quot;: &quot;Tempo decorrido medido de ponta a ponta; soma de chamadas inclui operações paralelas. Não comparar com os tempos históricos do iTomation.&quot;,
+  &quot;completedAt&quot;: &quot;2026-11-16T08:50:37.074Z&quot;,
+  &quot;integrityHash&quot;: &quot;88d3dcedeaf985b11fa69e71700ffd97f57a0c76dae30a4cc5fba57ecfec24f0&quot;
+}</pre><small>SHA-256 permite comparar integridade; não é assinatura independente nem prova de imutabilidade.</small></html>

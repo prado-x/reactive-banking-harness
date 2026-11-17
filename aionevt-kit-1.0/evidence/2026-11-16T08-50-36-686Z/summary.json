@@ -1,0 +1,212 @@
+{
+  "createdAt": "2026-11-16T08:50:38.029Z",
+  "kitVersion": "1.0.0",
+  "engineVersion": "0.1.0",
+  "nodeVersion": "v24.22.1",
+  "scope": "Automated internal reproduction using two fictional applications. Not an independent assessment or evidence of external adoption.",
+  "coreSha256": "111082a2f54988abe1080780858ae1608a15e8b95672234c4844d0da3c05d2a5",
+  "accepted": 8,
+  "total": 8,
+  "results": [
+    {
+      "id": "atlas-happy",
+      "application": "atlas",
+      "scenario": "happy",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "acceptancePassed": true,
+      "checks": [
+        {
+          "name": "Estado corresponde ao propósito do cenário",
+          "passed": true
+        },
+        {
+          "name": "Evidência corresponde ao hash registrado",
+          "passed": true
+        },
+        {
+          "name": "Os quatro critérios foram satisfeitos",
+          "passed": true
+        }
+      ],
+      "elapsedMs": 212,
+      "assertions": 4,
+      "traceCount": 4
+    },
+    {
+      "id": "atlas-contract",
+      "application": "atlas",
+      "scenario": "contract",
+      "expectedStatus": "failed",
+      "actualStatus": "failed",
+      "acceptancePassed": true,
+      "checks": [
+        {
+          "name": "Estado corresponde ao propósito do cenário",
+          "passed": true
+        },
+        {
+          "name": "Evidência corresponde ao hash registrado",
+          "passed": true
+        },
+        {
+          "name": "O vínculo incorreto foi efetivamente detectado",
+          "passed": true
+        }
+      ],
+      "elapsedMs": 162,
+      "assertions": 4,
+      "traceCount": 4
+    },
+    {
+      "id": "atlas-dependency",
+      "application": "atlas",
+      "scenario": "dependency",
+      "expectedStatus": "blocked",
+      "actualStatus": "blocked",
+      "acceptancePassed": true,
+      "checks": [
+        {
+          "name": "Estado corresponde ao propósito do cenário",
+          "passed": true
+        },
+        {
+          "name": "Evidência corresponde ao hash registrado",
+          "passed": true
+        },
+        {
+          "name": "A etapa dependente não foi executada",
+          "passed": true
+        }
+      ],
+      "elapsedMs": 75,
+      "assertions": 0,
+      "traceCount": 2
+    },
+    {
+      "id": "atlas-duplicate",
+      "application": "atlas",
+      "scenario": "duplicate",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "acceptancePassed": true,
+      "checks": [
+        {
+          "name": "Estado corresponde ao propósito do cenário",
+          "passed": true
+        },
+        {
+          "name": "Evidência corresponde ao hash registrado",
+          "passed": true
+        },
+        {
+          "name": "O reenvio retornou o mesmo recurso",
+          "passed": true
+        }
+      ],
+      "elapsedMs": 215,
+      "assertions": 5,
+      "traceCount": 5
+    },
+    {
+      "id": "harbor-happy",
+      "application": "harbor",
+      "scenario": "happy",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "acceptancePassed": true,
+      "checks": [
+        {
+          "name": "Estado corresponde ao propósito do cenário",
+          "passed": true
+        },
+        {
+          "name": "Evidência corresponde ao hash registrado",
+          "passed": true
+        },
+        {
+          "name": "Os quatro critérios foram satisfeitos",
+          "passed": true
+        }
+      ],
+      "elapsedMs": 170,
+      "assertions": 4,
+      "traceCount": 4
+    },
+    {
+      "id": "harbor-contract",
+      "application": "harbor",
+      "scenario": "contract",
+      "expectedStatus": "failed",
+      "actualStatus": "failed",
+      "acceptancePassed": true,
+      "checks": [
+        {
+          "name": "Estado corresponde ao propósito do cenário",
+          "passed": true
+        },
+        {
+          "name": "Evidência corresponde ao hash registrado",
+          "passed": true
+        },
+        {
+          "name": "O vínculo incorreto foi efetivamente detectado",
+          "passed": true
+        }
+      ],
+      "elapsedMs": 170,
+      "assertions": 4,
+      "traceCount": 4
+    },
+    {
+      "id": "harbor-dependency",
+      "application": "harbor",
+      "scenario": "dependency",
+      "expectedStatus": "blocked",
+      "actualStatus": "blocked",
+      "acceptancePassed": true,
+      "checks": [
+        {
+          "name": "Estado corresponde ao propósito do cenário",
+          "passed": true
+        },
+        {
+          "name": "Evidência corresponde ao hash registrado",
+          "passed": true
+        },
+        {
+          "name": "A etapa dependente não foi executada",
+          "passed": true
+        }
+      ],
+      "elapsedMs": 74,
+      "assertions": 0,
+      "traceCount": 2
+    },
+    {
+      "id": "harbor-duplicate",
+      "application": "harbor",
+      "scenario": "duplicate",
+      "expectedStatus": "passed",
+      "actualStatus": "passed",
+      "acceptancePassed": true,
+      "checks": [
+        {
+          "name": "Estado corresponde ao propósito do cenário",
+          "passed": true
+        },
+        {
+          "name": "Evidência corresponde ao hash registrado",
+          "passed": true
+        },
+        {
+          "name": "O reenvio retornou o mesmo recurso",
+          "passed": true
+        }
+      ],
+      "elapsedMs": 218,
+      "assertions": 5,
+      "traceCount": 5
+    }
+  ]
+}

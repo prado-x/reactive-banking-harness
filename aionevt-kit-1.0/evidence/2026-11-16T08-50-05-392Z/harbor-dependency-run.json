@@ -1,0 +1,36 @@
+{
+  "id": "67b14610-11b1-453c-8408-1f1595171cbb",
+  "version": "0.1.0",
+  "createdAt": "2026-11-16T08:50:05.549Z",
+  "planId": "90376753-c60b-42fd-a9cd-e2563ac05bae",
+  "planHash": "62fa7457344821ad2e22586df94e3c776a252bba8e862ef96e24b813fb11e3ce",
+  "application": "harbor",
+  "scenario": "dependency",
+  "mode": "synthetic-http",
+  "request": "Reprodução técnica interna com dados fictícios; verificar o critério previsto para este cenário.",
+  "status": "blocked",
+  "approval": {
+    "approved": true,
+    "planHash": "62fa7457344821ad2e22586df94e3c776a252bba8e862ef96e24b813fb11e3ce",
+    "source": "internal-reproduction-local-only",
+    "at": "2026-11-16T08:50:05.548Z"
+  },
+  "traces": [],
+  "assertions": [],
+  "scope": "Demonstração local com APIs simuladas e dados fictícios. Não representa cliente, adoção ou resultado bancário.",
+  "findings": [
+    {
+      "type": "dependency",
+      "message": "fetch failed"
+    },
+    {
+      "type": "control",
+      "message": "Operações dependentes não foram executadas."
+    }
+  ],
+  "elapsedMs": 3,
+  "sumCallMs": 0,
+  "timingNote": "Tempo decorrido medido de ponta a ponta; soma de chamadas inclui operações paralelas. Não comparar com os tempos históricos do iTomation.",
+  "completedAt": "2026-11-16T08:50:05.551Z",
+  "integrityHash": "e1f7d71cf85389e0bc675ad27ff30608c93c762106638277d5bbff1560e1ec1d"
+}

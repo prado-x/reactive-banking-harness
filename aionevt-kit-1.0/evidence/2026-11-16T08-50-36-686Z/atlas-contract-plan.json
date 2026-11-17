@@ -1,0 +1,81 @@
+{
+  "id": "308447cf-e515-4044-9951-8a26f8750b59",
+  "version": "0.1.0",
+  "createdAt": "2026-11-16T08:50:36.911Z",
+  "application": "atlas",
+  "scenario": "contract",
+  "request": "Reprodução técnica interna com dados fictícios; verificar o critério previsto para este cenário.",
+  "mode": "deterministic-template",
+  "environment": "local-synthetic",
+  "simulation": {
+    "injectedFault": "The mock returns injected-wrong-person instead of the expected customer identifier when creating the journey.",
+    "expectedRunStatus": "failed",
+    "interpretation": "A failed assertion in the contract scenario is the intended evidence that the injected mismatch was detected. The mock does not reject creation; the executor detects the wrong association on the subsequent GET."
+  },
+  "applicationContract": {
+    "customerResponse": {
+      "id": "synthetic-customer",
+      "synthetic": true
+    },
+    "consentResponse": {
+      "id": "synthetic-consent",
+      "active": true
+    },
+    "journeyRequest": {
+      "customerId": "synthetic-customer",
+      "consentRef": "synthetic-consent",
+      "synthetic": true
+    },
+    "normalJourneyResponse": {
+      "id": "generated UUID",
+      "customerId": "synthetic-customer",
+      "consentRef": "synthetic-consent",
+      "status": "ready",
+      "synthetic": true
+    },
+    "idempotency": "The mock indexes POST journeys by the idempotency-key header; a repeated key returns the same resource id.",
+    "scope": "Known local mock contract, not a discovered customer application. The executor checks active consent before the journey, then identity, consentRef and ready status; it does not perform a full schema or security validation."
+  },
+  "explanation": "Plano de referência parametrizado pelo catálogo; não é geração por IA. O pedido livre fica registrado como contexto e não altera as operações.",
+  "steps": [
+    {
+      "id": "customer",
+      "title": "Preparar pessoa fictícia",
+      "method": "POST",
+      "path": "/customers",
+      "dependsOn": []
+    },
+    {
+      "id": "consent",
+      "title": "Preparar consentimento fictício",
+      "method": "POST",
+      "path": "/consents",
+      "dependsOn": []
+    },
+    {
+      "id": "journey",
+      "title": "Executar jornada",
+      "method": "POST",
+      "path": "/applications",
+      "dependsOn": [
+        "customer",
+        "consent"
+      ]
+    },
+    {
+      "id": "verify",
+      "title": "Consultar e validar resultado",
+      "method": "GET",
+      "path": "/applications/{id}",
+      "dependsOn": [
+        "journey"
+      ]
+    }
+  ],
+  "assertions": [
+    "Vínculo com a pessoa sintética correta",
+    "Consentimento ativo",
+    "Estado final ready"
+  ],
+  "hash": "36924aeaa63a7574abad8166af5bf3cd7fc0774936b750550b047568b5de5526"
+}

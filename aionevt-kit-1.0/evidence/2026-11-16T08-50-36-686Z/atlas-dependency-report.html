@@ -1,0 +1,68 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AIOneVT · Evidências de execução</title><style>body{font:15px/1.6 system-ui;max-width:1050px;margin:40px auto;color:#183348;padding:20px}h1{border-bottom:3px solid #45a29e;padding-bottom:20px}table{border-collapse:collapse;width:100%;margin:20px 0;font-size:12px}td,th{border:1px solid #ccd8df;text-align:left;padding:10px;overflow-wrap:anywhere}th{background:#edf4f5}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f1f5f8;padding:16px;font-size:11px}small{color:#526575}@media print{body{margin:0}details{break-before:page}}</style><h1>AIOneVT · Evidências de execução</h1><p>Demonstração local com APIs simuladas e dados fictícios. Não são resultados de clientes ou bancários.</p><p><b>Bloqueada</b> · atlas · Dependência indisponível · 75 ms</p><p>ID: 7a90d009-2472-4e53-9cac-d0cd9eb59e0b<br>2026-11-16T08:50:37.078Z · v0.1.0</p><p>O tempo decorrido inclui operações paralelas; a soma das durações individuais não é a duração da jornada.</p><h2>Critérios de aceite</h2><table><tr><th>Critérios de aceite</th><th>Esperado</th><th>Obtido</th><th>Resultado</th></tr></table><h2>Chamadas HTTP registradas</h2><table><tr><th>Etapa</th><th>Operação</th><th>HTTP</th><th>Duração</th></tr><tr><td>Preparar pessoa fictícia</td><td>POST /customers</td><td>201</td><td>42 ms</td></tr><tr><td>Preparar consentimento fictício</td><td>POST /consents</td><td>503</td><td>73 ms</td></tr></table><h2>Constatações</h2><p>consent: API simulada retornou 503</p><p>Operações dependentes não foram executadas.</p><h2>Inspecionar registro original</h2><p>A evidência original é preservada no idioma registrado, sem traduzir valores nem alterar seu hash de integridade.</p><pre>{
+  &quot;id&quot;: &quot;7a90d009-2472-4e53-9cac-d0cd9eb59e0b&quot;,
+  &quot;version&quot;: &quot;0.1.0&quot;,
+  &quot;createdAt&quot;: &quot;2026-11-16T08:50:37.078Z&quot;,
+  &quot;planId&quot;: &quot;0dcb6bd4-6e93-457c-bd62-6cdbc3fa0b72&quot;,
+  &quot;planHash&quot;: &quot;e731e12a9db04da58a1ae58fd17eba51286ca8f9808c31866810f29628b745d8&quot;,
+  &quot;application&quot;: &quot;atlas&quot;,
+  &quot;scenario&quot;: &quot;dependency&quot;,
+  &quot;mode&quot;: &quot;synthetic-http&quot;,
+  &quot;request&quot;: &quot;Reprodução técnica interna com dados fictícios; verificar o critério previsto para este cenário.&quot;,
+  &quot;status&quot;: &quot;blocked&quot;,
+  &quot;approval&quot;: {
+    &quot;approved&quot;: true,
+    &quot;planHash&quot;: &quot;e731e12a9db04da58a1ae58fd17eba51286ca8f9808c31866810f29628b745d8&quot;,
+    &quot;source&quot;: &quot;internal-reproduction-local-only&quot;,
+    &quot;at&quot;: &quot;2026-11-16T08:50:37.078Z&quot;
+  },
+  &quot;traces&quot;: [
+    {
+      &quot;step&quot;: &quot;customer&quot;,
+      &quot;method&quot;: &quot;POST&quot;,
+      &quot;path&quot;: &quot;/customers&quot;,
+      &quot;startedOffsetMs&quot;: 1,
+      &quot;durationMs&quot;: 42,
+      &quot;statusCode&quot;: 201,
+      &quot;request&quot;: {
+        &quot;name&quot;: &quot;Synthetic Person&quot;,
+        &quot;synthetic&quot;: true
+      },
+      &quot;response&quot;: {
+        &quot;id&quot;: &quot;synthetic-customer&quot;,
+        &quot;synthetic&quot;: true
+      }
+    },
+    {
+      &quot;step&quot;: &quot;consent&quot;,
+      &quot;method&quot;: &quot;POST&quot;,
+      &quot;path&quot;: &quot;/consents&quot;,
+      &quot;startedOffsetMs&quot;: 2,
+      &quot;durationMs&quot;: 73,
+      &quot;statusCode&quot;: 503,
+      &quot;request&quot;: {
+        &quot;scope&quot;: &quot;testing&quot;,
+        &quot;synthetic&quot;: true
+      },
+      &quot;response&quot;: {
+        &quot;error&quot;: &quot;injected_dependency_failure&quot;
+      }
+    }
+  ],
+  &quot;assertions&quot;: [],
+  &quot;scope&quot;: &quot;Demonstração local com APIs simuladas e dados fictícios. Não representa cliente, adoção ou resultado bancário.&quot;,
+  &quot;findings&quot;: [
+    {
+      &quot;type&quot;: &quot;dependency&quot;,
+      &quot;message&quot;: &quot;consent: API simulada retornou 503&quot;
+    },
+    {
+      &quot;type&quot;: &quot;control&quot;,
+      &quot;message&quot;: &quot;Operações dependentes não foram executadas.&quot;
+    }
+  ],
+  &quot;elapsedMs&quot;: 75,
+  &quot;sumCallMs&quot;: 115,
+  &quot;timingNote&quot;: &quot;Tempo decorrido medido de ponta a ponta; soma de chamadas inclui operações paralelas. Não comparar com os tempos históricos do iTomation.&quot;,
+  &quot;completedAt&quot;: &quot;2026-11-16T08:50:37.154Z&quot;,
+  &quot;integrityHash&quot;: &quot;e20fdb976ef3c5519e0694058e8001d031be7b596c8a892cd0030b2705f01fb3&quot;
+}</pre><small>SHA-256 permite comparar integridade; não é assinatura independente nem prova de imutabilidade.</small></html>

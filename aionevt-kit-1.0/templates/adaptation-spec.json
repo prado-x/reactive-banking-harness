@@ -1,0 +1,11 @@
+{
+  "status": "DESIGN_TEMPLATE_NOT_EXECUTABLE",
+  "environment": "authorized-test-only",
+  "applicationOwner": "TO_BE_DEFINED_FOR_REAL_PILOT",
+  "operations": [],
+  "expectedResults": [],
+  "dataClassification": "synthetic-only initially",
+  "credentialReference": "external secret store; never embed secrets",
+  "evidenceRetention": "to be agreed with owner",
+  "authorization": "required before any connection"
+}

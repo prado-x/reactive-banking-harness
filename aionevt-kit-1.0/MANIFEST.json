@@ -1,0 +1,433 @@
+{
+  "kitVersion": "1.0.0",
+  "engineVersion": "0.1.0",
+  "publicPackagingEdition": 1,
+  "scope": "Owned synthetic kit; public-edition inventory, not original archive manifest.",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 53,
+      "sha256": "35898e77948df8d7e88ec81372dbf50e92b98dd7c531c4b6fbd5120ee78bb9c2"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1074,
+      "sha256": "bba3cdc00a5c893b8b3b86b12daf97e17057b5bb1f5ccbcfce57ea6e5173fe0c"
+    },
+    {
+      "path": "PROVENANCE.md",
+      "bytes": 2260,
+      "sha256": "a5870b62a7da0cc894a971994fcf491d68a58088b33f56b7e638f629fd9bbf8c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 12830,
+      "sha256": "f501ec44b3e7a0822c1c7f5dfab75e3ea62e079698c79e4c42630389cd79831a"
+    },
+    {
+      "path": "README_EN.md",
+      "bytes": 97,
+      "sha256": "6a7f7cb092f9c47d69f93d7a8e9f304ac7fad1758262d5443acd39ca403aeed6"
+    },
+    {
+      "path": "README_PT.md",
+      "bytes": 2813,
+      "sha256": "4efe45603b44700c55a74820e33040a267c984d5923734395c658c96e38776c2"
+    },
+    {
+      "path": "catalog.json",
+      "bytes": 1732,
+      "sha256": "2df4b752dd1f969e6aa7d13d9eda3d53fd54c2465230a4dc8d6ac3a013193134"
+    },
+    {
+      "path": "docs/GUIA_DE_TRANSFERENCIA.md",
+      "bytes": 2806,
+      "sha256": "e262cf76cf4134cfe6591ea1c640b34527584c5c4ba29448c415315fc6c8bff3"
+    },
+    {
+      "path": "docs/LIMITES_E_CONTROLES.md",
+      "bytes": 1339,
+      "sha256": "88d0828c0de322d1e963ccb6d01586b54291038bd935f8e933c67e38ff701cfb"
+    },
+    {
+      "path": "docs/TERMOS_PROPOSTOS.md",
+      "bytes": 770,
+      "sha256": "abde620c7c4a3f844d6526198072b93678ef894be909999ea8d840e08d78c104"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-05-392Z/LEIA_RESULTADOS.md",
+      "bytes": 966,
+      "sha256": "ba73aba47452add3ccff21f820a555730de8207b859da1bc84b14b81fd5a3e69"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-05-392Z/atlas-contract-plan.json",
+      "bytes": 2786,
+      "sha256": "6301e83352b2e1dd9a35676ae07d9e97e0e2ba34c6460fe50bfa5164315eeac7"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-05-392Z/atlas-contract-report.html",
+      "bytes": 3623,
+      "sha256": "602920168d04e6931e9aa6bf24ae408ff35b2552ea9e7fde548e587bb06e8e28"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-05-392Z/atlas-contract-run.json",
+      "bytes": 1379,
+      "sha256": "560aad7a85f679c75d5116176f0b5f7b851a3d723e23ad26e09e4fc282baf9e1"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-05-392Z/atlas-dependency-plan.json",
+      "bytes": 2763,
+      "sha256": "594917b2b38a404ccd7e9c5a7cfb872b57992e3c699d883fc262651be9ba4f59"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-05-392Z/atlas-dependency-report.html",
+      "bytes": 3623,
+      "sha256": "18d1b81a5a7b757d147de0dfb0ee04c6402dafa9935f1b0c8195bb1ff8150fc8"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-05-392Z/atlas-dependency-run.json",
+      "bytes": 1381,
+      "sha256": "a64d671e9e99732fcdd5c56289a100bfa3e8ffbc4a3761f6ceef6b2134d56f18"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-05-392Z/atlas-duplicate-plan.json",
+      "bytes": 2903,
+      "sha256": "45175f045318ab486933e1d77cba99cee9d3bb897e21381bde2def57820c6ddc"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-05-392Z/atlas-duplicate-report.html",
+      "bytes": 3615,
+      "sha256": "3dc73521c4b5a622a9f60fb1b9ce93fc1a45efcdd70ece14aedaada3894b30dc"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-05-392Z/atlas-duplicate-run.json",
+      "bytes": 1380,
+      "sha256": "0a1261c449c696efdf91ade85452e6f7da8afa720249b276e65956ea80653068"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-05-392Z/atlas-happy-plan.json",
+      "bytes": 2678,
+      "sha256": "7dab50961873144a46bd0257565933d2ba9b25317145f98cc6e8b7d1d336c419"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-05-392Z/atlas-happy-report.html",
+      "bytes": 3610,
+      "sha256": "7351890ad82e9ec73f7308ec877ea27632f794c912dc46c8c91304eb7ba64565"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-05-392Z/atlas-happy-run.json",
+      "bytes": 1377,
+      "sha256": "cd7ea2365420098e930b2e99215da52c5f4b8562ba61ecdb55125e417ef0bb07"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-05-392Z/harbor-contract-plan.json",
+      "bytes": 2779,
+      "sha256": "27034866182eb46d2994440f9882cf320e44e599e46010cd5ec8f10b0063792d"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-05-392Z/harbor-contract-report.html",
+      "bytes": 3625,
+      "sha256": "f4650bd9869aa85f7d5ec2b1c5cbb1cea66a60a80a21a08b74723d0bc14df6ed"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-05-392Z/harbor-contract-run.json",
+      "bytes": 1380,
+      "sha256": "590ca4dbae91b900ca62f337fe9f9e5c4109517d864527245ef050f6a33744a2"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-05-392Z/harbor-dependency-plan.json",
+      "bytes": 2756,
+      "sha256": "0f95e8b00128cbf95cc73b785e217a80dcc0e5f4f600b48eeaff5eb485005ad5"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-05-392Z/harbor-dependency-report.html",
+      "bytes": 3625,
+      "sha256": "daa0e1540a9b6bade21ecdeb281bd6da3ddf87ef7ac33a878ad16547b477e744"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-05-392Z/harbor-dependency-run.json",
+      "bytes": 1382,
+      "sha256": "0c74cc382ebf18a737bd3541ce7d391baeab6bc27de1c62e323d5924c62dba00"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-05-392Z/harbor-duplicate-plan.json",
+      "bytes": 2892,
+      "sha256": "c1f4b305808f015da7a5761f7aa9c0cd5499803e292c2d97d550e5697233eed6"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-05-392Z/harbor-duplicate-report.html",
+      "bytes": 3617,
+      "sha256": "a346236c50ecf05025f65a0b2dc89aee9f5317e1737d7245cb135e8524456584"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-05-392Z/harbor-duplicate-run.json",
+      "bytes": 1381,
+      "sha256": "8f317c29ff9947bb11614d3ac0e43bca18fa2386a6561fcfb28248072d6a5ab8"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-05-392Z/harbor-happy-plan.json",
+      "bytes": 2671,
+      "sha256": "77a14099daf96f60a7270169bca1f21ff1f65234fd6708c5483adf82d9b9b7dd"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-05-392Z/harbor-happy-report.html",
+      "bytes": 3610,
+      "sha256": "dabed0eeb94471a6ff63aa970b645aa454f90c9cd9f32dfdfd2ef77e72b12d3b"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-05-392Z/harbor-happy-run.json",
+      "bytes": 1377,
+      "sha256": "776b6cad24694fc4668310f96eca113e71291973449ee0f4dcc009fcd6aba212"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-05-392Z/summary.json",
+      "bytes": 6978,
+      "sha256": "57079e44b7ac3546eda560d65e162bbf0ed33c1cb173a71e5be29b00638c0306"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-36-686Z/LEIA_RESULTADOS.md",
+      "bytes": 944,
+      "sha256": "a8d2b898f5d187a30c665538c6252635de90032b7d43cee733f0dd1207e18f86"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-36-686Z/atlas-contract-plan.json",
+      "bytes": 2786,
+      "sha256": "a76e8810b6c92e25095a440ee0299118a05372bf1a020ff540dca1eb161899ff"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-36-686Z/atlas-contract-report.html",
+      "bytes": 7577,
+      "sha256": "03bc3010bf80b9d4aa64bad2f6b3f1dbdfa834d2ecd6b703689908d3b0805c7c"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-36-686Z/atlas-contract-run.json",
+      "bytes": 3526,
+      "sha256": "adb2d93d61d0d7bc4512b872c2f4a21f8caa0be6f58bbe9e00945d711a51800a"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-36-686Z/atlas-dependency-plan.json",
+      "bytes": 2763,
+      "sha256": "ee72c8606e199edd2f172e784308ebb1f775640ec9c21a9bccf9448ff3f9b70e"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-36-686Z/atlas-dependency-report.html",
+      "bytes": 4866,
+      "sha256": "aa206c4b7846d516887ba6a1e358b62213cc7d8e75522b995effb4ee19e8bcda"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-36-686Z/atlas-dependency-run.json",
+      "bytes": 2079,
+      "sha256": "776727127567d016b3f97aabc30b93e8e045ba0b95e12efacedda0d296235b76"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-36-686Z/atlas-duplicate-plan.json",
+      "bytes": 2903,
+      "sha256": "626e80915eaeaab252221f9737dafce74f4be272fcd61bafa02a845be2fd4278"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-36-686Z/atlas-duplicate-report.html",
+      "bytes": 8651,
+      "sha256": "08601eb13ec711acc04e09de5388eff1152621f6c120e7f72e88f92944a2d36a"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-36-686Z/atlas-duplicate-run.json",
+      "bytes": 4162,
+      "sha256": "be5faebda3698f7f6826f2eedfe76b9a20f94cd32e80608b92f0cccd2036a2fd"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-36-686Z/atlas-happy-plan.json",
+      "bytes": 2678,
+      "sha256": "7e43697f1dfcb215cf602fd29a9fc90bcf7169accf71db92b9a5c3a97f35ec31"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-36-686Z/atlas-happy-report.html",
+      "bytes": 7334,
+      "sha256": "7272468659d189dd24c687771a61b9388a5c62e6e7d74ae50ded06bf8656d921"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-36-686Z/atlas-happy-run.json",
+      "bytes": 3425,
+      "sha256": "57be89457852133021552ac91ab6dc8e3563c6b304bcf28763d0a763ed8ba68b"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-36-686Z/harbor-contract-plan.json",
+      "bytes": 2779,
+      "sha256": "93e6803c0642971262aed7a26dbc99176546a7fc7819a12811e42cedd86a178a"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-36-686Z/harbor-contract-report.html",
+      "bytes": 7561,
+      "sha256": "c3f8fb610141afe2079d5eaaf35086b9bf11d83a8491287c915806557ca29b55"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-36-686Z/harbor-contract-run.json",
+      "bytes": 3518,
+      "sha256": "0fc98a9e6ad1edb9172aa192c35a40d0e10ec01f975d606ed186a07ec50f2abc"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-36-686Z/harbor-dependency-plan.json",
+      "bytes": 2756,
+      "sha256": "3721adfbf899cead802d064c6aacf563d3c9943040f198186a670b011f2ae2aa"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-36-686Z/harbor-dependency-report.html",
+      "bytes": 4875,
+      "sha256": "f901309ad5c8fcd1a4df54f390fb0f9eb525463ca4823b688530c2915bb99bac"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-36-686Z/harbor-dependency-run.json",
+      "bytes": 2086,
+      "sha256": "1be5dbb7e7b7270f71dc4ed73981b1bbf52499983cc1a1a818a450281f496a27"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-36-686Z/harbor-duplicate-plan.json",
+      "bytes": 2892,
+      "sha256": "7d1d871c18f8b820791a3fc07aa15c032048f3ec03e7e5b88a5095ca7a02115b"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-36-686Z/harbor-duplicate-report.html",
+      "bytes": 8613,
+      "sha256": "451d0e645028f14c961d0e908df4ec715af8efffaadcceccd1e6602bde4ab26d"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-36-686Z/harbor-duplicate-run.json",
+      "bytes": 4138,
+      "sha256": "ac22773418d57fa4b9a4a45a4b8100b138cb22947ad29af628bde838469da7b4"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-36-686Z/harbor-happy-plan.json",
+      "bytes": 2671,
+      "sha256": "eb3f68b31a93d0fac5d38be5c271e08310b8e2868370d4798752c543ccda59ba"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-36-686Z/harbor-happy-report.html",
+      "bytes": 7307,
+      "sha256": "d107f18225c5272bdbb2387a56a62d8050d094b12fb826cca67091d14f87066c"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-36-686Z/harbor-happy-run.json",
+      "bytes": 3408,
+      "sha256": "4d4e4597c331e0b5ca085052abe0d84a566abb4b9c49dd9bce6131b9b7ba1eac"
+    },
+    {
+      "path": "evidence/2026-11-16T08-50-36-686Z/summary.json",
+      "bytes": 5407,
+      "sha256": "6bce7b82d017224d9b2392718e7fd5de0564242a09c6d3273e61f3f20a2ae59f"
+    },
+    {
+      "path": "evidence/CORE_TESTS.md",
+      "bytes": 693,
+      "sha256": "d8a62d70432d6c143c9f6988ebfa58d10c777c0a397d84f2bb2d10a6ffede037"
+    },
+    {
+      "path": "evidence/INDEX.json",
+      "bytes": 584,
+      "sha256": "29594e747530ceda2378faf4887e14d1f830aa3c8588eeb62a0cae8b09210390"
+    },
+    {
+      "path": "package.json",
+      "bytes": 377,
+      "sha256": "e82e53fdf49b4573948186ed62843d508d331504da1f6e094fecc8d089d5a8bc"
+    },
+    {
+      "path": "public/i18n.js",
+      "bytes": 16622,
+      "sha256": "aac17a5fc3f7aab5e3bfa9849483a3f19591b0f213186208049de5cf1ec4e802"
+    },
+    {
+      "path": "scenarios/atlas-contract.json",
+      "bytes": 179,
+      "sha256": "f5ad8e5f9adb72358da1d82d9c081cd27450629da0e35d2ea86a7b570d357bba"
+    },
+    {
+      "path": "scenarios/atlas-dependency.json",
+      "bytes": 181,
+      "sha256": "0e014e32487fa4e53f0836c7c699d521871538860c08d07906c2abfc8845c2da"
+    },
+    {
+      "path": "scenarios/atlas-duplicate.json",
+      "bytes": 180,
+      "sha256": "a1edbd54ce8fc7e3b7c78a63db0504f3b358da2756d26ec1a6c33ffeef3c9dbe"
+    },
+    {
+      "path": "scenarios/atlas-happy.json",
+      "bytes": 176,
+      "sha256": "944066c749d5793d29f5088365219981f20a394fd58e239bc9b0d2881f53142c"
+    },
+    {
+      "path": "scenarios/harbor-contract.json",
+      "bytes": 180,
+      "sha256": "e4432afe4005e111458c2149c620493d0215d7a7c856c8b5fb3f709667705479"
+    },
+    {
+      "path": "scenarios/harbor-dependency.json",
+      "bytes": 182,
+      "sha256": "60e549acfda5517c0b9fb5ec9f4ea27d63ef0a05edad62a822524ca0c5a63329"
+    },
+    {
+      "path": "scenarios/harbor-duplicate.json",
+      "bytes": 181,
+      "sha256": "014b247ab2345758ded88af9dc278fa4475e207a1b2c5a3a65904746c3c7330a"
+    },
+    {
+      "path": "scenarios/harbor-happy.json",
+      "bytes": 177,
+      "sha256": "87e12107d215534a9e05dce327ae8362280e92448d74e3e7dd6b924d28d63f2a"
+    },
+    {
+      "path": "scripts/reproduce.mjs",
+      "bytes": 4311,
+      "sha256": "f35c0239bce69d712ee53de746f9749984da72061d764de20644b568b60d2036"
+    },
+    {
+      "path": "scripts/verify-manifest.mjs",
+      "bytes": 872,
+      "sha256": "d460f9a05ad6d02a4f33eeb4bffdb6e45c0618b8c667044ff718a6c08077bbbe"
+    },
+    {
+      "path": "src/cli.mjs",
+      "bytes": 2716,
+      "sha256": "33ee31856c603a36203a0ec6f78fe35d449dfafeac5cfa0075bdc89bb8f888ca"
+    },
+    {
+      "path": "src/core.mjs",
+      "bytes": 11997,
+      "sha256": "111082a2f54988abe1080780858ae1608a15e8b95672234c4844d0da3c05d2a5"
+    },
+    {
+      "path": "src/mock.mjs",
+      "bytes": 2364,
+      "sha256": "baa681641f12be031be266ac107b683f6cc4e68115439f4e08ad037265079f13"
+    },
+    {
+      "path": "src/store.mjs",
+      "bytes": 1079,
+      "sha256": "d43f7a6e4546dfdb75361fa8ef6d9ab4110e4c468cb4a2fa3e7edb79424cfb5e"
+    },
+    {
+      "path": "templates/ACEITE_E_AVALIACAO.md",
+      "bytes": 827,
+      "sha256": "4c34974901369824d793f1ac48ed6be6cfc02b2bfc9009ff7a2027fe3f16bc54"
+    },
+    {
+      "path": "templates/REVIEW_RECORD_EN.md",
+      "bytes": 779,
+      "sha256": "992c48c9be607fe06756c72e46a4c8e5c3ea12635e9876f18da12ee2f3768e25"
+    },
+    {
+      "path": "templates/adaptation-spec.json",
+      "bytes": 426,
+      "sha256": "6839424e864d40504113e79b6728097098f091b3d13d30c5f95c932491a83532"
+    },
+    {
+      "path": "tests/core.test.mjs",
+      "bytes": 2412,
+      "sha256": "959c992c21dba30fd30027780b971e69401b9794a2a549b402843c90889ff219"
+    }
+  ]
+}

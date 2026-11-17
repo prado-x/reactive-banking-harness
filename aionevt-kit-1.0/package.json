@@ -1,0 +1,16 @@
+{
+  "name": "aionevt-reusable-validation-kit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x || 26.x"
+  },
+  "scripts": {
+    "reproduce": "node scripts/reproduce.mjs --approve-local",
+    "test": "node --test tests/core.test.mjs",
+    "verify": "node scripts/verify-manifest.mjs"
+  },
+  "dependencies": {},
+  "license": "MIT"
+}

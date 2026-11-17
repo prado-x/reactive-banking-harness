@@ -1,0 +1,36 @@
+{
+  "id": "a961668b-7b6b-428c-878d-2872e4bea160",
+  "version": "0.1.0",
+  "createdAt": "2026-11-16T08:50:05.556Z",
+  "planId": "e26d4ca7-f0eb-4a00-986c-6ed7c3f0b898",
+  "planHash": "d61f4c363851c7a0eb116d8d6e7e05487c1e6e4ad43c46ed44c2d27e1a909617",
+  "application": "harbor",
+  "scenario": "duplicate",
+  "mode": "synthetic-http",
+  "request": "Reprodução técnica interna com dados fictícios; verificar o critério previsto para este cenário.",
+  "status": "blocked",
+  "approval": {
+    "approved": true,
+    "planHash": "d61f4c363851c7a0eb116d8d6e7e05487c1e6e4ad43c46ed44c2d27e1a909617",
+    "source": "internal-reproduction-local-only",
+    "at": "2026-11-16T08:50:05.555Z"
+  },
+  "traces": [],
+  "assertions": [],
+  "scope": "Demonstração local com APIs simuladas e dados fictícios. Não representa cliente, adoção ou resultado bancário.",
+  "findings": [
+    {
+      "type": "dependency",
+      "message": "fetch failed"
+    },
+    {
+      "type": "control",
+      "message": "Operações dependentes não foram executadas."
+    }
+  ],
+  "elapsedMs": 3,
+  "sumCallMs": 0,
+  "timingNote": "Tempo decorrido medido de ponta a ponta; soma de chamadas inclui operações paralelas. Não comparar com os tempos históricos do iTomation.",
+  "completedAt": "2026-11-16T08:50:05.558Z",
+  "integrityHash": "cd5584ff3625c621c21b28c4a8a16af15574cc244faae2c86429465e3e2c2a6b"
+}

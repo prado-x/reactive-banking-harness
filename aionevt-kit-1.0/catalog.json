@@ -1,0 +1,55 @@
+{
+  "kitVersion": "1.0.0",
+  "engineVersion": "0.1.0",
+  "scope": "APIs locais fictícias; sem clientes reais e sem IA necessária",
+  "cases": [
+    {
+      "id": "atlas-happy",
+      "file": "scenarios/atlas-happy.json",
+      "expectedStatus": "passed",
+      "purpose": "Completar a jornada e preservar vínculos"
+    },
+    {
+      "id": "atlas-contract",
+      "file": "scenarios/atlas-contract.json",
+      "expectedStatus": "failed",
+      "purpose": "Detectar associação deliberadamente incorreta"
+    },
+    {
+      "id": "atlas-dependency",
+      "file": "scenarios/atlas-dependency.json",
+      "expectedStatus": "blocked",
+      "purpose": "Bloquear a jornada após falha de pré-requisito"
+    },
+    {
+      "id": "atlas-duplicate",
+      "file": "scenarios/atlas-duplicate.json",
+      "expectedStatus": "passed",
+      "purpose": "Confirmar reutilização do recurso no reenvio"
+    },
+    {
+      "id": "harbor-happy",
+      "file": "scenarios/harbor-happy.json",
+      "expectedStatus": "passed",
+      "purpose": "Completar a jornada e preservar vínculos"
+    },
+    {
+      "id": "harbor-contract",
+      "file": "scenarios/harbor-contract.json",
+      "expectedStatus": "failed",
+      "purpose": "Detectar associação deliberadamente incorreta"
+    },
+    {
+      "id": "harbor-dependency",
+      "file": "scenarios/harbor-dependency.json",
+      "expectedStatus": "blocked",
+      "purpose": "Bloquear a jornada após falha de pré-requisito"
+    },
+    {
+      "id": "harbor-duplicate",
+      "file": "scenarios/harbor-duplicate.json",
+      "expectedStatus": "passed",
+      "purpose": "Confirmar reutilização do recurso no reenvio"
+    }
+  ]
+}

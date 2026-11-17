@@ -1,0 +1,147 @@
+{
+  "id": "eec28da8-5c26-41f7-95ca-518fcbe328fb",
+  "version": "0.1.0",
+  "createdAt": "2026-11-16T08:50:37.805Z",
+  "planId": "2cc76b2d-e593-44ab-a971-8375de55b9db",
+  "planHash": "cbe3712edbf74cfe436a924460d0f0951dde9806fabcfd80feb33d910dc403ea",
+  "application": "harbor",
+  "scenario": "duplicate",
+  "mode": "synthetic-http",
+  "request": "Reprodução técnica interna com dados fictícios; verificar o critério previsto para este cenário.",
+  "status": "passed",
+  "approval": {
+    "approved": true,
+    "planHash": "cbe3712edbf74cfe436a924460d0f0951dde9806fabcfd80feb33d910dc403ea",
+    "source": "internal-reproduction-local-only",
+    "at": "2026-11-16T08:50:37.805Z"
+  },
+  "traces": [
+    {
+      "step": "customer",
+      "method": "POST",
+      "path": "/members",
+      "startedOffsetMs": 1,
+      "durationMs": 43,
+      "statusCode": 201,
+      "request": {
+        "name": "Synthetic Person",
+        "synthetic": true
+      },
+      "response": {
+        "memberRef": "synthetic-member",
+        "synthetic": true
+      }
+    },
+    {
+      "step": "consent",
+      "method": "POST",
+      "path": "/permissions",
+      "startedOffsetMs": 1,
+      "durationMs": 74,
+      "statusCode": 201,
+      "request": {
+        "scope": "testing",
+        "synthetic": true
+      },
+      "response": {
+        "id": "synthetic-consent",
+        "active": true
+      }
+    },
+    {
+      "step": "journey",
+      "method": "POST",
+      "path": "/accounts",
+      "startedOffsetMs": 75,
+      "durationMs": 47,
+      "statusCode": 201,
+      "request": {
+        "memberRef": "synthetic-member",
+        "consentRef": "synthetic-consent",
+        "synthetic": true
+      },
+      "response": {
+        "id": "9ae5e05c-2962-4c8c-af2d-8f0fd3756e27",
+        "memberRef": "synthetic-member",
+        "consentRef": "synthetic-consent",
+        "status": "ready",
+        "synthetic": true
+      }
+    },
+    {
+      "step": "repeat",
+      "method": "POST",
+      "path": "/accounts",
+      "startedOffsetMs": 122,
+      "durationMs": 47,
+      "statusCode": 200,
+      "request": {
+        "memberRef": "synthetic-member",
+        "consentRef": "synthetic-consent",
+        "synthetic": true
+      },
+      "response": {
+        "id": "9ae5e05c-2962-4c8c-af2d-8f0fd3756e27",
+        "memberRef": "synthetic-member",
+        "consentRef": "synthetic-consent",
+        "status": "ready",
+        "synthetic": true
+      }
+    },
+    {
+      "step": "verify",
+      "method": "GET",
+      "path": "/accounts/9ae5e05c-2962-4c8c-af2d-8f0fd3756e27",
+      "startedOffsetMs": 170,
+      "durationMs": 47,
+      "statusCode": 200,
+      "request": null,
+      "response": {
+        "id": "9ae5e05c-2962-4c8c-af2d-8f0fd3756e27",
+        "memberRef": "synthetic-member",
+        "consentRef": "synthetic-consent",
+        "status": "ready",
+        "synthetic": true
+      }
+    }
+  ],
+  "assertions": [
+    {
+      "label": "Consentimento ativo",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "label": "Reenvio não cria recurso adicional",
+      "expected": "9ae5e05c-2962-4c8c-af2d-8f0fd3756e27",
+      "actual": "9ae5e05c-2962-4c8c-af2d-8f0fd3756e27",
+      "passed": true
+    },
+    {
+      "label": "Pessoa vinculada corretamente",
+      "expected": "synthetic-member",
+      "actual": "synthetic-member",
+      "passed": true
+    },
+    {
+      "label": "Consentimento preservado",
+      "expected": "synthetic-consent",
+      "actual": "synthetic-consent",
+      "passed": true
+    },
+    {
+      "label": "Jornada pronta",
+      "expected": "ready",
+      "actual": "ready",
+      "passed": true
+    }
+  ],
+  "scope": "Demonstração local com APIs simuladas e dados fictícios. Não representa cliente, adoção ou resultado bancário.",
+  "findings": [],
+  "elapsedMs": 218,
+  "sumCallMs": 258,
+  "timingNote": "Tempo decorrido medido de ponta a ponta; soma de chamadas inclui operações paralelas. Não comparar com os tempos históricos do iTomation.",
+  "completedAt": "2026-11-16T08:50:38.023Z",
+  "integrityHash": "776b8eb68d3a4707d37b65a2dae0ba1a8a54e75b6353eadb9d192b0bd4088b69"
+}

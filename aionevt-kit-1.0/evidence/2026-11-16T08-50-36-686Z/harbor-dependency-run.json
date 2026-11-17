@@ -1,0 +1,68 @@
+{
+  "id": "467d9f7e-e5b8-4d99-8156-f4a257510d72",
+  "version": "0.1.0",
+  "createdAt": "2026-11-16T08:50:37.727Z",
+  "planId": "7a9c87c0-d733-4105-9147-2356cd5d0838",
+  "planHash": "5d54d0856e2efdb3feb6db12ac341790adee1b6246c03d1f35414515d4e84134",
+  "application": "harbor",
+  "scenario": "dependency",
+  "mode": "synthetic-http",
+  "request": "Reprodução técnica interna com dados fictícios; verificar o critério previsto para este cenário.",
+  "status": "blocked",
+  "approval": {
+    "approved": true,
+    "planHash": "5d54d0856e2efdb3feb6db12ac341790adee1b6246c03d1f35414515d4e84134",
+    "source": "internal-reproduction-local-only",
+    "at": "2026-11-16T08:50:37.727Z"
+  },
+  "traces": [
+    {
+      "step": "customer",
+      "method": "POST",
+      "path": "/members",
+      "startedOffsetMs": 1,
+      "durationMs": 41,
+      "statusCode": 201,
+      "request": {
+        "name": "Synthetic Person",
+        "synthetic": true
+      },
+      "response": {
+        "memberRef": "synthetic-member",
+        "synthetic": true
+      }
+    },
+    {
+      "step": "consent",
+      "method": "POST",
+      "path": "/permissions",
+      "startedOffsetMs": 1,
+      "durationMs": 72,
+      "statusCode": 503,
+      "request": {
+        "scope": "testing",
+        "synthetic": true
+      },
+      "response": {
+        "error": "injected_dependency_failure"
+      }
+    }
+  ],
+  "assertions": [],
+  "scope": "Demonstração local com APIs simuladas e dados fictícios. Não representa cliente, adoção ou resultado bancário.",
+  "findings": [
+    {
+      "type": "dependency",
+      "message": "consent: API simulada retornou 503"
+    },
+    {
+      "type": "control",
+      "message": "Operações dependentes não foram executadas."
+    }
+  ],
+  "elapsedMs": 74,
+  "sumCallMs": 113,
+  "timingNote": "Tempo decorrido medido de ponta a ponta; soma de chamadas inclui operações paralelas. Não comparar com os tempos históricos do iTomation.",
+  "completedAt": "2026-11-16T08:50:37.801Z",
+  "integrityHash": "2eec737db01aa98eadbd59495f247fc796b288f03416f294e86b97a50fd273e2"
+}

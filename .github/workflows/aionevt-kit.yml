@@ -1,0 +1,45 @@
+name: AIOneVT synthetic kit
+on:
+  push:
+    paths:
+      - 'aionevt-kit-1.0/**'
+      - '.github/workflows/aionevt-kit.yml'
+  pull_request:
+    paths:
+      - 'aionevt-kit-1.0/**'
+      - '.github/workflows/aionevt-kit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ['24', '26']
+    defaults:
+      run:
+        working-directory: aionevt-kit-1.0
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Runtime and inventory
+        run: |
+          node --version
+          node scripts/verify-manifest.mjs
+      - name: Eleven core tests
+        run: node --test tests/core.test.mjs
+      - name: Eight synthetic acceptance cases
+        run: node scripts/reproduce.mjs --approve-local
+      - name: Preserve synthetic evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: synthetic-evidence-node-${{ matrix.node }}
+          path: aionevt-kit-1.0/evidence/
+          retention-days: 14

@@ -1,0 +1,126 @@
+{
+  "id": "1fc33315-2cbd-4d6e-ba97-fa4de559f8ca",
+  "version": "0.1.0",
+  "createdAt": "2026-11-16T08:50:37.552Z",
+  "planId": "59df9920-3c3c-489c-9510-e94bf83d9535",
+  "planHash": "5831a2a670af33066fa317a32487dc638baba69a2d6d60f286e7f0dbef4a64a1",
+  "application": "harbor",
+  "scenario": "contract",
+  "mode": "synthetic-http",
+  "request": "Reprodução técnica interna com dados fictícios; verificar o critério previsto para este cenário.",
+  "status": "failed",
+  "approval": {
+    "approved": true,
+    "planHash": "5831a2a670af33066fa317a32487dc638baba69a2d6d60f286e7f0dbef4a64a1",
+    "source": "internal-reproduction-local-only",
+    "at": "2026-11-16T08:50:37.552Z"
+  },
+  "traces": [
+    {
+      "step": "customer",
+      "method": "POST",
+      "path": "/members",
+      "startedOffsetMs": 1,
+      "durationMs": 42,
+      "statusCode": 201,
+      "request": {
+        "name": "Synthetic Person",
+        "synthetic": true
+      },
+      "response": {
+        "memberRef": "synthetic-member",
+        "synthetic": true
+      }
+    },
+    {
+      "step": "consent",
+      "method": "POST",
+      "path": "/permissions",
+      "startedOffsetMs": 1,
+      "durationMs": 73,
+      "statusCode": 201,
+      "request": {
+        "scope": "testing",
+        "synthetic": true
+      },
+      "response": {
+        "id": "synthetic-consent",
+        "active": true
+      }
+    },
+    {
+      "step": "journey",
+      "method": "POST",
+      "path": "/accounts",
+      "startedOffsetMs": 74,
+      "durationMs": 47,
+      "statusCode": 201,
+      "request": {
+        "memberRef": "synthetic-member",
+        "consentRef": "synthetic-consent",
+        "synthetic": true
+      },
+      "response": {
+        "id": "08e1d4bb-4ac9-4c72-9dde-91f6b11186ba",
+        "memberRef": "injected-wrong-person",
+        "consentRef": "synthetic-consent",
+        "status": "ready",
+        "synthetic": true
+      }
+    },
+    {
+      "step": "verify",
+      "method": "GET",
+      "path": "/accounts/08e1d4bb-4ac9-4c72-9dde-91f6b11186ba",
+      "startedOffsetMs": 121,
+      "durationMs": 48,
+      "statusCode": 200,
+      "request": null,
+      "response": {
+        "id": "08e1d4bb-4ac9-4c72-9dde-91f6b11186ba",
+        "memberRef": "injected-wrong-person",
+        "consentRef": "synthetic-consent",
+        "status": "ready",
+        "synthetic": true
+      }
+    }
+  ],
+  "assertions": [
+    {
+      "label": "Consentimento ativo",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    },
+    {
+      "label": "Pessoa vinculada corretamente",
+      "expected": "synthetic-member",
+      "actual": "injected-wrong-person",
+      "passed": false
+    },
+    {
+      "label": "Consentimento preservado",
+      "expected": "synthetic-consent",
+      "actual": "synthetic-consent",
+      "passed": true
+    },
+    {
+      "label": "Jornada pronta",
+      "expected": "ready",
+      "actual": "ready",
+      "passed": true
+    }
+  ],
+  "scope": "Demonstração local com APIs simuladas e dados fictícios. Não representa cliente, adoção ou resultado bancário.",
+  "findings": [
+    {
+      "type": "assertion",
+      "message": "Pessoa vinculada corretamente"
+    }
+  ],
+  "elapsedMs": 170,
+  "sumCallMs": 210,
+  "timingNote": "Tempo decorrido medido de ponta a ponta; soma de chamadas inclui operações paralelas. Não comparar com os tempos históricos do iTomation.",
+  "completedAt": "2026-11-16T08:50:37.723Z",
+  "integrityHash": "3d5aa38b5dc7c53c359bdd1922489d48f05e8c81ea5da44fa957817bf86d0c9c"
+}

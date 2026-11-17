@@ -1,0 +1,17 @@
+{
+  "records": [
+    {
+      "folder": "2026-11-16T08-50-05-392Z",
+      "accepted": 0,
+      "total": 8,
+      "classification": "local-connection-restricted"
+    },
+    {
+      "folder": "2026-11-16T08-50-36-686Z",
+      "accepted": 8,
+      "total": 8,
+      "classification": "authorized-local-reproduction"
+    }
+  ],
+  "interpretation": "A primeira tentativa sofreu falha de conexão local. A execução autorizada seguinte é a reprodução concluída. Não omitir tentativas nem tratar o status failed do cenário negativo como falha do teste de detecção."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "d10490f5-af0e-48c4-aafd-9822f2d79478",
+  "version": "0.1.0",
+  "createdAt": "2026-11-16T08:50:05.426Z",
+  "planId": "aadc9951-8045-4b40-a903-48ba89d10c9c",
+  "planHash": "26c4e708368d8b261cdb493b605aacb408a2068f76450b49a6b7ca88ddc1dd88",
+  "application": "atlas",
+  "scenario": "happy",
+  "mode": "synthetic-http",
+  "request": "Reprodução técnica interna com dados fictícios; verificar o critério previsto para este cenário.",
+  "status": "blocked",
+  "approval": {
+    "approved": true,
+    "planHash": "26c4e708368d8b261cdb493b605aacb408a2068f76450b49a6b7ca88ddc1dd88",
+    "source": "internal-reproduction-local-only",
+    "at": "2026-11-16T08:50:05.425Z"
+  },
+  "traces": [],
+  "assertions": [],
+  "scope": "Demonstração local com APIs simuladas e dados fictícios. Não representa cliente, adoção ou resultado bancário.",
+  "findings": [
+    {
+      "type": "dependency",
+      "message": "fetch failed"
+    },
+    {
+      "type": "control",
+      "message": "Operações dependentes não foram executadas."
+    }
+  ],
+  "elapsedMs": 62,
+  "sumCallMs": 0,
+  "timingNote": "Tempo decorrido medido de ponta a ponta; soma de chamadas inclui operações paralelas. Não comparar com os tempos históricos do iTomation.",
+  "completedAt": "2026-11-16T08:50:05.487Z",
+  "integrityHash": "e4008e76f16351cca610c6456646873ba42b422813cfe23c0dd34b6c64c7b903"
+}
